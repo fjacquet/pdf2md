@@ -71,7 +71,7 @@ make run-test
 
 ## Release & Versioning
 
-Releases are cut by tagging on `maincd`:
+Releases are cut by tagging on `main`:
 
 ```bash
 git tag v0.1.2 -m "…" && git push origin v0.1.2
